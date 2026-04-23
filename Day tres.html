@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael | CE 100L Builder Portfolio</title>
+    
+    <!-- Bold Tech Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <style>
+        /* CSS RESET */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body { 
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0f172a 100%);
+            background-attachment: fixed;
+            color: #e2e8f0;
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION BAR */
+        nav {
+            background: rgba(15, 23, 42, 0.9);
+            backdrop-filter: blur(12px);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid rgba(165, 180, 252, 0.2);
+        }
+
+        .logo { font-weight: 800; font-size: 1.6rem; color: #a5b4fc; letter-spacing: 2px; }
+
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 25px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: 700; transition: 0.3s; }
+        nav ul li a:hover { color: #a5b4fc; }
+
+        /* WIDER MAIN CONTAINER */
+        .container {
+            max-width: 1100px; /* SPREAD OUT: Increased from 900px */
+            margin: 50px auto;
+            padding: 0 30px;
+        }
+
+        /* HERO HEADER - BOLD LOOK */
+        header {
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        h1 { 
+            font-size: 4.5rem; /* BIGGER & BOLDER */
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #ffffff, #a5b4fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* BOLD SECTIONS */
+        section {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 40px; /* MORE SPACE */
+            border-radius: 25px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease;
+        }
+        
+        section:hover { transform: translateY(-5px); }
+
+        h2 { 
+            color: #a5b4fc; 
+            font-family: 'Roboto Mono', monospace; 
+            font-weight: 700;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+        }
+
+        /* BOLD PROGRESS LISTS */
+        .progress-list li {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* WHATSAPP BUTTON - BOLD & WIDE */
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 800; /* VERY BOLD */
+            font-size: 1.2rem;
+            display: block;
+            text-align: center;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+        }
+        .whatsapp-btn:hover { background: #1ebe57; transform: scale(1.01); }
+
+        /* INPUT FIELDS */
+        input, textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 12px;
+            color: white;
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+
+        footer { text-align: center; padding: 50px; opacity: 0.4; font-weight: 700; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MICHAEL.BUILDER</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#logs">Logs</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container" id="home">
+        <header>
+            <h1>I CHOOSE DISCIPLINE</h1>
+            <p style="font-size: 1.3rem; font-weight: 700; color: #94a3b8;">
+                Laptop: 4GB RAM | VS Code: Dead | Will: <b>Unbreakable</b>
+            </p>
+        </header>
+
+        <section id="logs">
+            <h2>🚀 CURRENT PROGRESS: PHY 104</h2>
+            <ul class="progress-list">
+                <li>✅ Coulomb's & Ohm's Law (Mastered)</li>
+                <li>⚡ Electric Fields & Surface Tension</li>
+                <li>🧪 Mechanical Engineering Prep</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🛡️ THE 4GB WAR MACHINE</h2>
+            <p style="font-weight: 600;">Status: Notepad is my new IDE. No lag, just pure HTML/CSS code.</p>
+            <p style="margin-top:15px; color: #a5b4fc;"><b>Day 3 Milestone:</b> Expanded layout & Bold aesthetic achieved.</p>
+        </section>
+
+        <section id="contact">
+            <h2>📩 SECURE A SPOT</h2>
+            <p style="margin-bottom: 20px; font-weight: 600;">Need help with PHY or a Web Project? Let's chat.</p>
+            
+            <input type="text" id="name" placeholder="Full Name" required>
+            <textarea id="msg" rows="4" placeholder="Your Message..." required></textarea>
+            
+            <button onclick="send()" class="whatsapp-btn">SEND TO WHATSAPP</button>
+        </section>
+
+        <footer>
+            &copy; 2024 Michael | CE 100L | UNILAG Builder
+        </footer>
+    </div>
+
+    <script>
+        function send() {
+            const name = document.getElementById('name').value;
+            const message = document.getElementById('msg').value;
+            const phone = "2348131673134";
+            
+            if(!name || !message) { alert("Fill in the blanks, Builder!"); return; }
+            
+            const url = `https://wa.me{phone}?text=Name: ${encodeURIComponent(name)}%0aMessage: ${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
